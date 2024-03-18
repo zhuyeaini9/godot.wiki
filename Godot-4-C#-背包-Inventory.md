@@ -16,8 +16,10 @@
    * 改变当前拖动物品的ZIndex，以便显示在前面
    * 物品到新位置
 5. NInventoryPanel 交换物品
-6. NWeaponInventoryPanel 只接受武器类型的物品
-7. 物品属性文本定制显示
+6. 物品整理
+7. 背包分页
+8. NWeaponInventoryPanel 只接受武器类型的物品
+9. 物品属性文本定制显示
 
 # 代码
 https://gitee.com/yezhuhong/godot
