@@ -3,11 +3,11 @@
 * .Net SDK
 * VSCode
 
-# Godot主界面
+# Godot 主界面
 <img width="1427" alt="image" src="https://github.com/zhuyeaini9/godot/assets/37789892/7b8ded3a-5211-434d-a7b9-87fde5a9641b">
 
-# Godot配置
+# Godot 配置
 * 配置VSCode编辑代码
 
-# VSCode配置
+# VSCode 配置
 * 配置从VSCode启动程序(调试用)
