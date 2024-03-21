@@ -11,3 +11,10 @@
 
 # VSCode 配置
 * 配置从VSCode启动程序(调试用)
+
+# 代码
+* https://gitee.com/yezhuhong/godot
+
+# 其他
+* 有问题可在评论区留言，也可加V:zhuyeaini9 进群讨论。
+
