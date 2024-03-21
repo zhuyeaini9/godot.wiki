@@ -9,7 +9,7 @@
 # Godot 配置
 * 配置VSCode编辑代码
 
-# VSCode 配置
+# 调试 VSCode 配置
 * 配置从VSCode启动程序(调试用)
 
 # 代码
