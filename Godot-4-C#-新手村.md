@@ -8,7 +8,7 @@
 
 # Godot 配置
 * 配置VSCode编辑代码
-
+* VSCode 安装C#插件
 # 调试
 * GD.Print(msg) 打印日志
 * 打断点 配置从VSCode启动程序(调试用)
