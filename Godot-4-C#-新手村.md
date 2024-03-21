@@ -11,7 +11,7 @@
 
 # 调试
 * GD.Print(msg) 打印日志
-* 配置从VSCode启动程序(调试用)
+* 打断点 配置从VSCode启动程序(调试用)
 
 # 代码
 * https://gitee.com/yezhuhong/godot
