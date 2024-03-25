@@ -13,6 +13,13 @@
 * GD.Print(msg) 打印日志
 * 打断点 配置从VSCode启动程序(调试用)
 
+# 实例化场景
+  * 场景是描述节点树结构的文件类型
+
+# 继承场景
+
+# 信号处理
+
 # 代码
 * https://gitee.com/yezhuhong/godot
 
