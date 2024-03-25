@@ -18,7 +18,7 @@
 5. NInventoryPanel 交换物品
 6. 物品整理
 7. 背包分页
-8. NWeaponInventoryPanel 只接受武器类型的物品
+8. NWeaponInventoryPanel 只接受武器类型的物品 （继承场景NInventoryPanel)
 9. 物品属性文本定制显示
 
 # 粉丝要求功能：捡宝箱
