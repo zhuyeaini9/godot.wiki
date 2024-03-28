@@ -28,6 +28,10 @@
 3. 制作NGame场景，加入2个宝箱，加入角色
 4. 测试功能
 
+# 粉丝要求功能：商店 物品买卖
+1. NStoreInventoryPanel 重新实现了ongui逻辑
+2. 自定义买卖信号
+
 # 代码
 https://gitee.com/yezhuhong/godot
 
